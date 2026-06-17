@@ -1,0 +1,248 @@
+//Anabelle  dos Santos Gonçalves - atividade 15
+// - Arrays em JavaScript
+
+// Nível 1 — Básico
+//1. Lista de nomes
+
+let alunos = ["Pedro", "Julia", "Clara", "Ana", "Caio"];
+console.log(alunos);
+console.log(alunos[0]);
+console.log(alunos[4]);
+
+//2. Lista de frutas
+let frutas = ["Maçã", "Banana", "Morango", "Pera"];
+console.log(frutas[0]);
+console.log(frutas[1]);
+console.log(frutas[2]);
+console.log(frutas[3]);
+
+//3. Acessando posições
+let cores = ["Vermelho", "Roxo", "Rosa", "Lilás", "Azul"];
+console.log(cores[0]);
+console.log(cores[2]);
+console.log(cores[4]);
+
+//4. Alterando um valor
+let produtos = ["Pastel", "Suco", "Coxinha"];
+produtos[1] = "Refrigerante";
+console.log(produtos);
+
+//5. Quantidade de elementos
+let cidades = ["Campinas", "Hortolândia", "Campinas", "Curitiba", "Valinhos"];
+console.log(cidades.length);
+
+
+//Nível 2 — Manipulação de arrays
+//6. Adicionando no final
+let jogos = ["Roblox", "The Sims", "Minecraft"];
+jogos.push("Subway Surf");
+console.log(jogos);
+
+//7. Adicionando no início
+let matérias = ["Matemática", "Artes", "Física"];
+matérias.unshift("Português");
+console.log(matérias);
+
+//8. Removendo o último item
+let cantina = ["Salgado", "Pipoca", "Brownie", "Chocolate"];
+cantina.pop();
+console.log(cantina);
+
+//9. Removendo o primeiro item
+let nomesAlunos = ["Lucas", "Duda", "João", "Rafael"]
+nomesAlunos.shift();
+console.log(nomesAlunos)
+
+//10. Lista atualizada
+let comidas = ["Pastel", "Suco", "Coxinha", "Chocolate"];
+comidas.push("Pão de Queijo");
+comidas.shift();
+comidas[2] = "Esfiha";
+console.log(comidas);
+console.log(comidas.length);
+
+
+//Nível 3 — Percorrendo arrays com for
+//11. Mostrando todos os alunos
+let alunos2 = ["Carol", "Maria", "Emma", "Alana", "Pietra"];
+for (let i = 0; i <alunos2.length; i++) {
+    console.log(alunos2[i])
+}
+
+//12. Lista numerada
+let filmes = ["Cinderela", "Divertida mente", "Carros", "Luca", "Enrolado"];
+for (let i = 0; i < filmes.length; i++) {
+console.log((i + 1) + "- " + filmes[i]);
+}
+
+//13. Produtos da cantina
+let produtosCantina = ["Pastel", "Suco", "Coxinha", "Pão de Queijo", "Chiclete"];
+for (let i = 0; i < produtosCantina.length; i++)  {
+    console.log("Produto " + (i + 1) + ": " + produtosCantina[i]);
+}
+
+//14. Notas dos alunos
+let notas = [8.0, 7.5, 9.0, 10.0, 4.0];
+for (let i = 0; i < notas.length; i++) {
+    console.log(notas[i])
+}
+
+//15. Verificando presença
+let alunosPresentes = ["Agata", "Vitor", "Matheus", "Bianca", "Tiana"];
+for (let i = 0; i < alunosPresentes.length; i++) {
+    console.log(alunosPresentes[i] + " está presente.");
+}
+
+//Exercício 16. Soma dos números
+
+const numeros = [1, 3, 7, 10, 5];
+let soma = 0;
+for (let i = 0; i < numeros.length; i++){
+soma = soma + numeros[i];
+}
+console.log('A soma é: ' + soma);
+
+//Exercício 17. Média de notas
+const notas = [4.5, 5.0, 6.5, 10.0];
+let soma = 0;
+
+for (let i = 0; i < notas.length; i++) {
+soma = soma + notas[i];
+}
+const media = soma / notas.length;
+console.log('A média é: ' + media);
+
+//Exercício 18. Maior número
+
+const numeros = [1, 3, 5, 7, 9, 11];
+let maior = numeros[0];
+for (let i = 1; i < numeros.length; i++) {
+if (numeros[i] > maior) {
+maior = numeros[i];
+}
+}
+console.log('O maior número é: ' + maior);
+
+//Exercício 19. Menor número
+
+const numeros = [15, 27, 67, 10, 2, 12];
+let menor = numeros[0];
+for (let i = 1; i < numeros.length; i++) {
+if (numeros[i] < menor) {
+menor = numeros[i];
+}
+}
+console.log('O menor número é: ' + menor);
+
+//Exercício 20. Quantidade de números pares
+
+const numeros = [2,4,6,8,10,12,14,16];
+let contador = 0;
+for (let i = 0; i < numeros.length; i++) {
+if (numeros[i] % 2 === 0) {
+contador++;
+}
+}
+console.log('a quantidade de números pares é: ' + contador);
+
+//Exercício 21. Aprovados e reprovados
+
+let notas = [7.0, 4.0, 8.0, 6.5, 9.0, 10];
+for (let i = 0; i < notas.length; i++) {
+if (notas[i] >= 6) {
+console.log('Aprovado');
+} else {
+console.log('Reprovado');
+}
+}
+
+//Exercício 22. Procurando um produto
+
+let produtos = ["Pastel", "Suco", "Coxinha", "Chocolate"];
+let produtoBuscado = "Coxinha";
+let encontrado = false;
+for (let i = 0; i < produtos.length; i++) {
+if (produtos[i] === produtoBuscado) {
+encontrado = true;
+}
+}
+if (encontrado) {
+console.log('produto encontrado');
+} else {
+console.log('produto não encontrado');
+}
+
+//Exercício 23. Verificando nota baixa
+
+let notas = [6.0, 7.5, 8.5, 9.5, 4.0];
+let notabaixa = false;
+for (let i = 0; i < notas.length; i++) {
+if (notas[i] < 6) {
+notabaixa = true;
+}
+}
+if (notabaixa) {
+console.log('Existe nota abaixo da média');
+} else {
+console.log('Todas as notas estão boas');
+}
+
+//Exercício 24. Contando notas acima da média
+
+const notas = [5.0, 10.0, 6.0, 7.5, 9.0, 8.5];
+let contador = 0;
+
+for (let i = 0; i < notas.length; i++) {
+if (notas[i] >= 7) {
+contador = contador + 1;
+}
+}
+console.log("Quantidade de notas boas: " + contador);
+
+//Exercício 25. Lista de tarefas
+
+let tarefas = [
+"Arrumar a cama",
+"Escovar os dentes",
+"Tomar café",
+"Organizar o material escolar",
+"Ler um livro"
+];
+console.log("Lista original");
+for (let i = 0; i < tarefas.length; i++) {
+console.log(tarefas[i]);
+}
+tarefas.push("Tomar banho");
+console.log("Lista atualizada");
+for (let i = 0; i < tarefas.length; i++) {
+  console.log(tarefas[i]);
+}
+
+//Desafio final — Sistema simples da cantina
+
+
+let produtos = ["Coxinha","Refrigerante","Pipoca","Pão de Queijo","Bolo"];
+console.log("Lista original");
+for (let i = 0; i < produtos.length; i++) {
+console.log(produtos[i]);
+}
+produtos.push("Chocolate");
+let remover = produtos.shift();
+produtos[1] = "Suco";
+console.log("Lista atualizada");
+for (let i = 0; i < produtos.length; i++) {
+console.log(produtos[i]);
+}
+console.log("Quantidade final de produtos: " + produtos.length);
+letprodutoBuscado = "Coxinha";
+let encontrado = false;
+for (let i = 0; i < produtos.length; i++) {
+if (produtos[i] === produtoBuscado) {
+encontrado = true;
+}
+}
+if (encontrado) {
+console.log('Produto encontrado');
+} else {
+console.log('Produto não encontrado');
+}
